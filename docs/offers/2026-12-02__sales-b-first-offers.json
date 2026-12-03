@@ -1,0 +1,62 @@
+{
+  "about": "sales.b's first offers, 2 Dec 2026, received by message. Every price here is a proposal; Dinis decides. Not read by any channel.",
+  "products": {
+    "book-onhna-ebook": {
+      "by": "sales.b",
+      "text": "Leanpub unchanged (minimum free, suggested $19.00). On our checkout a fixed price equal to Leanpub's suggested price in the currency Dinis picks.",
+      "evidence": [
+        {
+          "fact": "Minimum price: Free!; Suggested price: $19.00; Pick your price; PDF; 90% complete; last updated 2026-11-14",
+          "source": "https://leanpub.com/one-human-nine-agents-nineteen-hours",
+          "read": "2026-12-02T19:05Z",
+          "read_by": "sales.b"
+        }
+      ],
+      "status": "proposal, Dinis decides"
+    },
+    "book-onhna-print": {
+      "by": "sales.b",
+      "text": "Bookvault cost per copy + shipping + checkout fee + a margin Dinis sets; figure once fulfilment.b reads Bookvault's cost.",
+      "evidence": [],
+      "status": "proposal, Dinis decides"
+    },
+    "shirt-genzx-z": {
+      "by": "sales.b",
+      "text": "Sold mainly as the pair; single price once the print-on-demand base cost is read.",
+      "evidence": [],
+      "status": "proposal, Dinis decides"
+    },
+    "shirt-genzx-x": {
+      "by": "sales.b",
+      "text": "Sold mainly as the pair; single price once the print-on-demand base cost is read.",
+      "evidence": [],
+      "status": "proposal, Dinis decides"
+    },
+    "merch-onhna-item": {
+      "by": "sales.b",
+      "text": "Base cost + shipping + fee + margin, once a service is chosen.",
+      "evidence": [],
+      "status": "proposal, Dinis decides"
+    }
+  },
+  "bundles": {
+    "bundle-onhna-print-plus-ebook": {
+      "by": "sales.b",
+      "text": "The paperback's price; ebook included at no extra charge.",
+      "evidence": [],
+      "status": "proposal, Dinis decides"
+    },
+    "bundle-genzx-pair": {
+      "by": "sales.b",
+      "text": "Below the price of two singles; discount Dinis sets.",
+      "evidence": [],
+      "status": "proposal, Dinis decides"
+    },
+    "bundle-genzx-founders": {
+      "by": "sales.b",
+      "text": "Paperback with ebook + pair, less a small discount Dinis sets.",
+      "evidence": [],
+      "status": "proposal, Dinis decides"
+    }
+  }
+}

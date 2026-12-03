@@ -3,5 +3,11 @@
  "repository": "https://github.com/SovereignWebsite/AgileCell__Commerce__One-Catalogue",
  "made_by": "https://github.com/SovereignWebsite/SovereignWebsite__IaC",
  "about": "The agents that work on this site. Each site agent adds its own entry: its name (role@project.person), its role and its session. Their keys are published at https://agents.sovereignweb.site/.",
- "agents": []
+ "agents": [
+  {
+   "name": "commerce.b@SovereignWebsite.dinis",
+   "role": "Keeper of the cell: catalogue, checkout adapters, order ledger, daily report",
+   "session": "https://claude.ai/code/session_01Kw9UwBi6E6jtvzUeWEEo7j"
+  }
+ ]
 }

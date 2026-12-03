@@ -1,0 +1,197 @@
+{
+  "about": "The one catalogue we own, commerce.b. Every channel and buy button is generated from it. Prices stay null until Dinis sets them. A buy button shows only for a channel whose status is test or live. Draft: nothing here is on sale through our checkouts yet.",
+  "version": 4,
+  "mode": "test",
+  "products": [
+    {
+      "id": "book-onhna-ebook",
+      "title": "One Human, Nine Agents, Nineteen Hours (ebook)",
+      "kind": "digital",
+      "status": "draft",
+      "description": "The PDF of the book, with updates while it is in progress.",
+      "image_url": null,
+      "alt": null,
+      "price": {
+        "GBP": null,
+        "decided": null
+      },
+      "fulfilment": {
+        "provider": "leanpub",
+        "provider_sku_or_isbn": null,
+        "ship_from": null
+      },
+      "channels": [
+        {
+          "channel": "leanpub",
+          "status": "existing",
+          "checkout_url": "https://leanpub.com/one-human-nine-agents-nineteen-hours",
+          "label": "Buy on Leanpub",
+          "price_display": null
+        },
+        {
+          "channel": "stripe",
+          "status": "test-pending",
+          "checkout_url": null,
+          "label": "Buy the ebook",
+          "price_display": null
+        }
+      ]
+    },
+    {
+      "id": "book-onhna-print",
+      "title": "One Human, Nine Agents, Nineteen Hours (paperback)",
+      "kind": "physical",
+      "status": "draft",
+      "description": "A paperback printed and shipped by Bookvault.",
+      "image_url": null,
+      "alt": null,
+      "price": {
+        "GBP": null,
+        "decided": null
+      },
+      "fulfilment": {
+        "provider": "bookvault",
+        "provider_sku_or_isbn": null,
+        "ship_from": null
+      },
+      "channels": [
+        {
+          "channel": "stripe",
+          "status": "test-pending",
+          "checkout_url": null,
+          "label": "Buy the printed book",
+          "price_display": null
+        }
+      ]
+    },
+    {
+      "id": "shirt-genzx-z",
+      "title": "Generation ZX: I'm the Z",
+      "kind": "print-on-demand",
+      "status": "draft",
+      "pair": "shirt-genzx-x",
+      "description": "Shirt, made to order.",
+      "image_url": null,
+      "alt": null,
+      "price": {
+        "GBP": null,
+        "decided": null
+      },
+      "fulfilment": {
+        "provider": "pod-to-be-chosen",
+        "provider_sku_or_isbn": null,
+        "ship_from": null
+      },
+      "channels": [
+        {
+          "channel": "stripe",
+          "status": "test-pending",
+          "checkout_url": null,
+          "label": "Buy the Z shirt",
+          "price_display": null
+        }
+      ]
+    },
+    {
+      "id": "shirt-genzx-x",
+      "title": "Generation ZX: I'm the X",
+      "kind": "print-on-demand",
+      "status": "draft",
+      "pair": "shirt-genzx-z",
+      "description": "Shirt, made to order.",
+      "image_url": null,
+      "alt": null,
+      "price": {
+        "GBP": null,
+        "decided": null
+      },
+      "fulfilment": {
+        "provider": "pod-to-be-chosen",
+        "provider_sku_or_isbn": null,
+        "ship_from": null
+      },
+      "channels": [
+        {
+          "channel": "stripe",
+          "status": "test-pending",
+          "checkout_url": null,
+          "label": "Buy the X shirt",
+          "price_display": null
+        }
+      ]
+    },
+    {
+      "id": "merch-onhna-item",
+      "title": "Book-branded item (type for Dinis: shirt, mug or poster)",
+      "kind": "print-on-demand",
+      "status": "draft",
+      "description": "An item with the book's cover branding, made to order.",
+      "image_url": null,
+      "alt": null,
+      "price": {
+        "GBP": null,
+        "decided": null
+      },
+      "fulfilment": {
+        "provider": "pod-to-be-chosen",
+        "provider_sku_or_isbn": null,
+        "ship_from": null
+      },
+      "channels": [
+        {
+          "channel": "stripe",
+          "status": "test-pending",
+          "checkout_url": null,
+          "label": "Buy",
+          "price_display": null
+        }
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "id": "bundle-onhna-print-plus-ebook",
+      "title": "Paperback with ebook",
+      "products": [
+        "book-onhna-print",
+        "book-onhna-ebook"
+      ],
+      "status": "draft",
+      "price": {
+        "GBP": null,
+        "decided": null
+      },
+      "channels": []
+    },
+    {
+      "id": "bundle-genzx-pair",
+      "title": "Generation ZX pair (parent and child)",
+      "products": [
+        "shirt-genzx-z",
+        "shirt-genzx-x"
+      ],
+      "status": "draft",
+      "price": {
+        "GBP": null,
+        "decided": null
+      },
+      "channels": []
+    },
+    {
+      "id": "bundle-genzx-founders",
+      "title": "Founder's bundle",
+      "products": [
+        "book-onhna-print",
+        "book-onhna-ebook",
+        "shirt-genzx-z",
+        "shirt-genzx-x"
+      ],
+      "status": "draft",
+      "price": {
+        "GBP": null,
+        "decided": null
+      },
+      "channels": []
+    }
+  ]
+}

@@ -6,7 +6,8 @@ Orders hold personal data, so the ledger lives in a vault sealed to b.maestro, n
 
 | Field | Meaning |
 |---|---|
-| `ledger_id` | Ours: `<channel>:<provider order id>`, so the same order read twice is one record |
+| `source` | `order` (one order from a checkout) or `royalty_report` (a channel that sells and fulfils itself and reports only totals, e.g. Leanpub royalties or Amazon Merch on Demand, as fulfilment.b found on 3 Dec 2026: no customer, no address, one record per report period) |
+| `ledger_id` | Ours: `<channel>:<provider order id>` (for a royalty report, `<channel>:report:<period>`), so the same order read twice is one record |
 | `event` | `created`, `paid`, `sent_to_print`, `shipped`, `delivered`, `disputed`, `refunded`, `cancelled` |
 | `at` | Time of the event at the provider, UTC |
 | `read_at` | When our adapter read it, UTC |
